@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration >
+
+
+    <input>
+        <net-file value="revelstoke-v4_with_light.net.xml"/>
+        <route-files value="Traffic_1_Sep2023_v2_wv4_types.rou.xml"/>
+        <additional-files value="VS_synthetic_v2_wv2_sorted.add.xml,detectors.add.xml"/>
+		
+    </input>
+	
+	<output>
+		<collision-output value="collision_results.xml"/>
+	</output>	
+		
+    <time>
+	
+		<step-length value="1"/>
+		<default.action-step-length value="1"/>
+        <begin value="0"/>
+        <end value="86400"/>
+    </time>
+	
+	<Processing>
+		<collision.action value="remove"/>
+		<collision.stoptime value="300"/>
+	</Processing>
+	
+	<ssmdevice>
+    <device.ssm.probability value="1"/>
+    <device.ssm.file value="ssm_results_behavior_50.xml"/>
+    <device.ssm.write-positions value="0"/>     
+    <device.ssm.write-lane-positions value="0"/>
+	</ssmdevice>
+
+
+
+</configuration>

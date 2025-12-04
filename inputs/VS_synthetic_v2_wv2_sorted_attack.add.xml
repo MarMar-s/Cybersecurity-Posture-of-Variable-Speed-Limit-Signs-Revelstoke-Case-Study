@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-10 15:48:36 by Eclipse SUMO netedit Version 1.19.0
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- Other additionals -->
+    <variableSpeedSign id="VS_10_EB" lanes="135670433.1176_0 135670418_0 135670408_0 548066837_0 548066840_0 548066838_0 135670427_0 135670414_0 231133081_0 231133153_0" pos="4317.97,8363.10" name="Taft Rd EB">
+		<step time="0.00" speed="22.22"/>
+	</variableSpeedSign>
+    <variableSpeedSign id="VS_10_WB" lanes="-1356704330_0 626834470_0 852581953#0_0 852581953#0_1 852581953#1_0 852581953#1_1 852581953#2_0 852581953#2_1 135670436_0 135670436_1 852252714#0_0 852252714#0_1 852252714#1_0 852252714#1_1 852252714#3_0 852252714#3_1" pos="4321.83,8380.62" name="Avoca Rd WB">
+		<step time="0.00" speed="22.22"/>
+	</variableSpeedSign>
+    <variableSpeedSign id="VS_11_EB" lanes="364401150_0 364401150_1 364401129_0 364401129_1 -626834470_0 135670433_0" pos="1516.39,7995.17" name="Avoca Rd EB">
+        <step time="0.00" speed="22.22"/>
+	</variableSpeedSign>
+	<variableSpeedSign id="VS_1_WB" lanes="-582491548_0 -582491546_0 -582491546_1 -501467187_0 -582491555_0 -582491555_1" pos="33394.60,7801.91" name="Revelstoke-Boulder WB">
+        <step time="0.00" speed="22.22"/>
+		<step time="20640.00" speed="22.22"/>
+        <step time="57600.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_2_EB" lanes="5824915550_0 501467187_0 582491546_0 582491548_0 626858418_0" pos="29048.01,5840.11" name="Revelstoke-Boulder EB ">
+        <step time="0.00" speed="22.22"/>
+	</variableSpeedSign>
+	<variableSpeedSign id="VS_2_WB" lanes="-582491555.641_0 -582491555.641_1 -582491556_0 -269760725_0 122574739_0 501467188_0 501467188_1 122574743_0 122574743_1 122574736_0 122574736_1" pos="29032.77,5843.81" name="Clanwilliam WB ">
+        <step time="0.00" speed="22.22"/>
+		<step time="57600.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_3_EB" lanes="501467194.169_1 501467194.169_0 122574742_0 122574742_1 122574735_0 122574735_1 183335775_0 183335775_1 269760725_0 269760725_1 582491556_0 582491555_0" pos="24737.59,4281.56" name="Calnwilliam EB">
+        <step time="0.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_3_WB" lanes="122574736.113_0 122574736.113_1 501467191_0 -122573801_0 -122573803_0 -165410694_0" pos="24710.23,4285.08" name="Summit Lake WB ">
+        <step time="0.00" speed="22.22"/>
+		<step time="36000.00" speed="27.78"/>
+        <step time="57600.00" speed="22.22"/>
+        <step time="59820.00" speed="22.22"/>
+        <step time="68520.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_4_EB" lanes="165410694.1175_0 122573803_0 122573801_0 122574741_0 501467194_0 501467194_1" pos="21718.29,2926.95" name="Summit Lake EB">
+        <step time="0.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_4_WB" lanes="-1654106940_0 -165410706_0 -165410697_0 -479502662_0" pos="21718.29,2926.95" name="victor Creek WB">
+        <step time="0.00" speed="22.22"/>
+        <step time="59820.00" speed="22.22"/>
+        <step time="61560.00" speed="22.22"/>
+        <step time="63240.00" speed="22.22"/>
+        <step time="64740.00" speed="22.22"/>
+        <step time="66120.00" speed="22.22"/>
+        <step time="67320.00" speed="22.22"/>
+        <step time="69540.00" speed="22.22"/>
+        <step time="73500.00" speed="22.22"/>
+        <step time="74940.00" speed="22.22"/>
+        <step time="77640.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_5_WB" lanes="-4795026620_0 -479502663_0 -808135753_0" pos="19362.65,877.74" name="Three Valley WB">
+        <step time="0.00" speed="22.22"/>
+        <step time="60060.00" speed="22.22"/>
+        <step time="78180.00" speed="22.22"/>
+        <step time="79740.00" speed="22.22"/>
+        <step time="82740.00" speed="22.22"/>
+        <step time="84540.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_6_EB" lanes="808135753.46_0 479502663_0 479502662_0 479502662.176_0 165410697_0 165410706_0 165410694_0" pos="16599.13,1.35" name="Three Valley EB">
+        <step time="0.00" speed="22.22"/>
+        <step time="70680.00" speed="22.22"/>
+        <step time="72660.00" speed="22.22"/>
+        <step time="74940.00" speed="22.22"/>
+        <step time="76740.00" speed="22.22"/>
+        <step time="77820.00" speed="22.22"/>
+        <step time="81540.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_6_WB" lanes="-8081357530_0 -135670413_0 -135670412_0 -367891773_0 -367891741_0 -135670425_0" pos="16594.73,14.26" name="Rutherford WB">
+        <step time="0.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_7_EB" lanes="135670425.695_0 367891741_0 367891741_1 367891773_0 135670412_0 135670413_0 808135753_0" pos="14338.65,4580.30" name="Rutherford EB">
+        <step time="0.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_7_WB" lanes="-1356704250_0 -135670435_0 -135670429_0" pos="14338.30,4596.75" name="Camp Creek WB">
+        <step time="0.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_8_EB" lanes="135670429.280_0 135670435_0 135670425_0" pos="12130.03,5456.59" name="Camp Creek EB">
+        <step time="0.00" speed="22.22"/>
+    </variableSpeedSign>
+    <variableSpeedSign id="VS_8_WB" lanes="-1356704290_0 -135670419_0 -231133146_0 -231133096_0 -231133153_0" pos="12115.92,5468.93" name="Enchanted Forest WB">
+        <step time="0.00" speed="22.22"/>
+	</variableSpeedSign>    
+	<variableSpeedSign id="VS_9_EB" lanes="231133153.372_0 231133096_0 231133146_0 135670419_0" pos="7765.39,5299.10" name="Enchanted Forest EB">
+		<step time="0.00" speed="22.22"/>
+	</variableSpeedSign>
+    <variableSpeedSign id="VS_9_WB" lanes="-2311331530_0 -231133081_0 -135670414_0 -135670427_0 -548066838_0 -548066840_0 -548066837_0 -135670408_0 -135670418_0 -135670433_0" pos="7760.58,5314.50" name="Taft Rd WB">
+        <step time="0.00" speed="22.22"/>
+    </variableSpeedSign>
+</additional>
